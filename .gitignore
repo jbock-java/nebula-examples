@@ -1,0 +1,7 @@
+/.idea
+*.iml
+*~
+*.swp
+/.gradle
+/gradlew.bat
+/build
