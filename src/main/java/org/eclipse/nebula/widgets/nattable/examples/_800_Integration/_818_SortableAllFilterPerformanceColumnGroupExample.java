@@ -189,11 +189,9 @@ public class _818_SortableAllFilterPerformanceColumnGroupExample {
     private List<ExtendedPersonWithAddress> alternativePersons = createAlternativePersons();
 
     private AtomicBoolean alternativePersonsActive = new AtomicBoolean(false);
-    private final Shell shell;
     private NatTable natTable;
 
-    public _818_SortableAllFilterPerformanceColumnGroupExample(Shell shell) {
-        this.shell = shell;
+    private  _818_SortableAllFilterPerformanceColumnGroupExample() {
     }
 
     // on mac, needs jvm option: -XstartOnFirstThread
@@ -201,11 +199,11 @@ public class _818_SortableAllFilterPerformanceColumnGroupExample {
     public static void main(String[] args) {
         Shell shell = new Shell(Display.getDefault(), SWT.SHELL_TRIM);
         shell.setLayout(new GridLayout(1, false));
-        _818_SortableAllFilterPerformanceColumnGroupExample example = new _818_SortableAllFilterPerformanceColumnGroupExample(shell);
+        _818_SortableAllFilterPerformanceColumnGroupExample example = new _818_SortableAllFilterPerformanceColumnGroupExample();
         example.createExampleControl(shell);
         shell.setMaximized(true);
         shell.open();
-        while (!example.shell.isDisposed()) {
+        while (!shell.isDisposed()) {
             if (!Display.getDefault().readAndDispatch()) {
                 Display.getDefault().sleep();
             }
